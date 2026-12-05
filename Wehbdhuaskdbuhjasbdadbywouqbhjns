@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0f1115">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Phone Control</title>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background: #0f1115;
+        overflow: hidden;
+      }
+      iframe {
+        border: none;
+        width: 100%;
+        margin-top: -34px;
+        height: calc(100% + 34px);
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <iframe src="https://script.google.com/macros/s/AKfycbzpsvv4PDaqG2sjfzd0H2sviH0s7htfsL5jBKhb_1f_dpZ0HOtWQqeRl4b0n5U-hatZ/exec"></iframe>
+  </body>
+</html>
